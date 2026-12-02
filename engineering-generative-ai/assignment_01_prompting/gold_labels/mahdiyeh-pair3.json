@@ -1,0 +1,22 @@
+
+{
+    "pair_id": "mahdiyeh-pair3",
+    "domain": "Medical Image Computing",
+    "paper_a": {
+        "title": "Development and External Validation of 18F-FDG PET-Based Radiomic Model for Predicting Pathologic Complete Response after Neoadjuvant Chemotherapy in Breast Cancer",
+        "authors": "Chae Hong Lim, Joon Young Choi, Joon Ho Choi, Jun-Hee Lee, Jihyoun Lee, Cheol Wan Lim, Zisun Kim, Sang-Keun Woo, Soo Bin Park, Jung Mi Park",
+        "year": 2023,
+        "doi_or_url": "https://doi.org/10.3390/cancers15153842"
+    },
+    "paper_b": {
+        "title": "The Predictive Role of Radiomics in Breast Cancer Patients Imaged by [18F]FDG PET: Preliminary Results from a Prospective Cohort",
+        "authors": "Fabrizia Gelardi, Lara Cavinato, Rita De Sanctis, Gaia Ninatti, Paola Tiberio, Marcello Rodari, Alberto Zambelli, Armando Santoro, Bethania Fernandes, Arturo Chiti, Lidija Antunovic, Martina Sollini",
+        "year": 2024,
+        "doi_or_url": "https://doi.org/10.3390/diagnostics14202312"
+    },
+    "conflicting_claim": "Pretreatment FDG-PET radiomic features provide useful predictive information for pathologic complete response after neoadjuvant chemotherapy in breast cancer, whereas a prospective study found that its radiomics-based models failed to reliably predict this outcome.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Page 1, Abstract, and Page 7, Section 3.4: Lim et al. reported radiomics-only AUC values of 0.963, 0.731, and 0.729 for training, internal validation, and external validation cohorts, respectively. Combining radiomics with HER2 status increased these values to 0.993, 0.772, and 0.906. Pages 4-6, Sections 2.4-2.5 and 3.3, describe the extraction of 72 radiomic features and the selection of seven features using LASSO logistic regression.",
+    "evidence_b": "Page 9, Sections 3-4: Gelardi et al. reported a cross-validation accuracy of 0.4975 (+/- 0.1084) for the radiomics-only model and 0.4663 (+/- 0.0976) for the combined clinical and radiomics model. Pages 2-3 describe the extraction of 71 first-order radiomic features and dimensionality reduction using PCA. Page 10, Sections 4-5, identifies the exclusion of higher-order radiomic features as a possible limitation and concludes that treatment response could not be reliably predicted in the prospective cohort.",
+    "explanation": "Lim et al. reported promising pCR prediction using a retrospective cohort, higher-order radiomic features, LASSO feature selection, and external validation. Gelardi et al. obtained poor predictive performance in a prospective cohort restricted to HER2-positive and triple-negative breast cancer, using first-order features, PCA, and cross-validation. Differences in patient populations, feature extraction, study design, and statistical methodology may explain the divergent findings, although their individual effects were not established. Because the studies used different evaluation metrics and protocols, the results cannot be directly compared numerically, and the negative findings do not invalidate the original model."
+}
