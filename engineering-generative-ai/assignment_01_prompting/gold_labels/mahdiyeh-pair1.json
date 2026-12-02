@@ -1,0 +1,22 @@
+
+{
+    "pair_id": "mahdiyeh-pair1",
+    "domain": "Medical Image Computing",
+    "paper_a": {
+        "title": "Brain Tumor Segmentation Using Convolutional Neural Networks in MRI Images",
+        "authors": "Sérgio Pereira, Adriano Pinto, Victor Alves, Carlos A. Silva",
+        "year": 2016,
+        "doi_or_url": "https://doi.org/10.1109/TMI.2016.2538465"
+    },
+    "paper_b": {
+        "title": "Deep learning for automatic brain tumour segmentation on MRI: evaluation of recommended reporting criteria via a reproduction and replication study",
+        "authors": "Emilia Gryska, Isabella Björkman-Burtscher, Asgeir Store Jakola, Tora Dunås, Justin Schneiderman, Rolf A. Heckemann",
+        "year": 2022,
+        "doi_or_url": "https://doi.org/10.1136/bmjopen-2021-059000"
+    },
+    "conflicting_claim": "The proposed 2D CNN achieves strong brain tumour segmentation performance on the BraTS 2015 benchmark, but an independent reproduction study was unable to reproduce the reported results.",
+    "conflict_type": "replication_failure",
+    "evidence_a": "Page 1, Abstract, and Page 11, Section IV-D: Pereira et al. reported Dice similarity coefficients of 0.78, 0.65, and 0.75 for the whole tumour, tumour core, and enhancing tumour, respectively, achieving second place in the BraTS 2015 Challenge. Page 4, Section III-A, reports a challenge set of 53 cases.",
+    "evidence_b": "Page 5, Table 2: Gryska et al. obtained Dice scores of 0.36, 0.25, and 0.17 using HGG model parameters, and 0.25, 0.14, and 0.13 using LGG model parameters, respectively. Pages 5-6 identify insufficient preprocessing documentation, including unavailable patch normalization parameters, as the main obstacle to reproduction. Page 4 reports a test set of 110 examinations.",
+    "explanation": "Pereira et al. reported strong brain tumour segmentation performance using a CNN combined with intensity normalization and other preprocessing techniques. Gryska et al. were unable to reproduce these results and identified insufficient preprocessing documentation, particularly unavailable patch normalization parameters, as the main obstacle. The studies also report different evaluation set sizes (53 versus 110 cases), limiting direct comparability. This reproduction failure highlights insufficient methodological documentation rather than proving that the original results were incorrect."
+}
