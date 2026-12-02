@@ -1,0 +1,22 @@
+
+{
+    "pair_id": "mahdiyeh-pair2",
+    "domain": "Medical Image Computing",
+    "paper_a": {
+        "title": "Self-Supervised Pre-Training of Swin Transformers for 3D Medical Image Analysis",
+        "authors": "Yucheng Tang, Dong Yang, Wenqi Li, Holger R. Roth, Bennett Landman, Daguang Xu, Vishwesh Nath, Ali Hatamizadeh",
+        "year": 2022,
+        "doi_or_url": "https://doi.org/10.1109/CVPR52688.2022.02007"
+    },
+    "paper_b": {
+        "title": "nnU-Net Revisited: A Call for Rigorous Validation in 3D Medical Image Segmentation",
+        "authors": "Fabian Isensee, Tassilo Wald, Constantin Ulrich, Michael Baumgartner, Saikat Roy, Klaus Maier-Hein, Paul F. Jäger",
+        "year": 2024,
+        "doi_or_url": "https://doi.org/10.1007/978-3-031-72114-4_47"
+    },
+    "conflicting_claim": "The reported superior segmentation performance of Swin UNETR over CNN-based nnU-Net on the BTCV benchmark does not persist under a standardized evaluation protocol with training from scratch.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "PDF page 6, Table 1: Tang et al. reported average Dice scores of 0.918 for Swin UNETR and 0.888 for nnU-Net on the BTCV public test leaderboard. Page 5, Sections 5.1-5.2, describes self-supervised pre-training on 5,050 CT scans and ensembling predictions from five cross-validation models. Section 5.4.1 reports a slightly different Swin UNETR Dice score of 0.908; this reference uses the value from Table 1.",
+    "evidence_b": "Page 7, Table 1: Isensee et al. reported BTCV Dice scores of 78.89% for Swin UNETR, 83.08% for the original nnU-Net, and 85.04% for MedNeXt L k5. Pages 5-6, Section 3, describe standardized configuration, consistent five-fold cross-validation splits, and a common maximum GPU memory budget of 40 GB. Page 3, Section 2.1, directly cites Tang et al. when discussing self-supervised pre-training and ensembling as potential confounding performance boosters.",
+    "explanation": "Tang et al. reported superior BTCV segmentation performance using Swin UNETR with large-scale self-supervised pre-training and ensembling. Isensee et al. found that CNN-based architectures outperformed Swin UNETR under standardized evaluation conditions, with the compared models trained from scratch. Differences in pre-training, ensembling, model configuration, and evaluation protocols prevent attributing the original performance advantage solely to the Transformer architecture. These findings challenge claims of general architectural superiority without disproving the benefits of self-supervised pre-training or the original leaderboard results."
+}
