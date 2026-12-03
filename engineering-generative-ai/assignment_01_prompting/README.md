@@ -3,7 +3,8 @@
 
 **Course:** Engineering with Generative AI  
 **Semester:** Winter Semester 2026/27  
-**Student:** Abbas Mahdiyeh  
+**Student:** Abbas Mahdiyeh Najafabadi
+ **StudentID:** 433986
 **University:** RPTU Kaiserslautern-Landau
 
 ## 1. Project Overview
