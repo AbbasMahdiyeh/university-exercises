@@ -1,0 +1,29 @@
+
+You are a scientific literature analyst.
+
+Analyze the following two scientific papers and identify their main scientific disagreement.
+
+Classify the disagreement using exactly one of the following conflict types:
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+Use only the information provided in the paper titles and abstracts. Do not invent evidence or unsupported details. Acknowledge uncertainty when the provided information is insufficient.
+
+Paper A:
+Title: {paper_a_title}
+Abstract: {paper_a_abstract}
+
+Paper B:
+Title: {paper_b_title}
+Abstract: {paper_b_abstract}
+
+Return only a valid JSON object with the following fields:
+- conflicting_claim: A clear statement of the main scientific disagreement.
+- conflict_type: Exactly one of the six allowed conflict types.
+- explanation: Two to four sentences explaining the disagreement.
+
+Do not include Markdown, code fences, or additional commentary.
