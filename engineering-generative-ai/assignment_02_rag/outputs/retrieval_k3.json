@@ -1,0 +1,259 @@
+{
+  "retrieval_method": "Dense Retrieval",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "top_k_per_paper": 3,
+  "pairs": {
+    "pair1": {
+      "A": {
+        "query": "What model architecture, preprocessing, datasets, experimental methods, and results are reported for brain tumor segmentation using convolutional neural networks in MRI?",
+        "passages": [
+          {
+            "rank": 1,
+            "chunk_id": "pair1_A_0001",
+            "pair_id": "pair1",
+            "paper": "A",
+            "source_file": "Pair1_A.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8478,
+            "text": "This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/TMI.2016.2538465, IEEE Transactions on Medical Imaging 1 Brain Tumor Segmentation using Convolutional Neural Networks in MRI Images Se´rgio Pereira, Adriano Pinto, Victor Alves and Carlos A. Silva Abstract—Among brain tumors, gliomas are the most common The accurate segmentation of gliomas and its intra-tumoral and aggressive, leading to a very short life expectancy in their structures is important not only for treatment planning, but also highest grade. Thus, treatment planning is"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pair1_A_0121",
+            "pair_id": "pair1",
+            "paper": "A",
+            "source_file": "Pair1_A.pdf",
+            "page_number": 11,
+            "section": "V. CONCLUSIONS                                                 and the BRATS 2012 challenge.",
+            "section_verified": false,
+            "similarity": 0.8388,
+            "text": "V. CONCLUSIONS and the BRATS 2012 challenge. In summary, we propose a novel CNN-based method for segmentation of brain tumors in MRI images. We start by REFERENCES a pre-processing stage consisting of bias ﬁeld correction, [1] S. Bauer et al., “A survey of mri-based medical image analysis for brain intensity and patch normalization. After that, during training, tumor studies,” Physics in medicine and biology, vol. 58, no. 13, pp. 97– the number of training patches is artiﬁcially augmented by 129, 2013. [2] D. N. Louis et al., “The 2007 who classiﬁcation of tumours of the central rotating the training patches,"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pair1_A_0005",
+            "pair_id": "pair1",
+            "paper": "A",
+            "source_file": "Pair1_A.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8371,
+            "text": "investigated the use of intensity normalization as a pre-processing step, which though not common in CNN-based segmentation In brain tumor segmentation, we ﬁnd several methods that methods, proved together with data augmentation to be very explicitly develop a parametric or non-parametric probabilistic effective for brain tumor segmentation in MRI images. Our pro- model for the underlying data. These models usually include posal was validated in the Brain Tumor Segmentation Challenge a likelihood function corresponding to the observations and a 2013 database (BRATS 2013), obtaining simultaneously the ﬁrst prior model. Being abnormalities, tumors can be segmented as position for the complete,"
+          }
+        ]
+      },
+      "B": {
+        "query": "What reproduction and replication experiments, preprocessing steps, methods, evaluation results, and limitations are reported for brain tumor MRI segmentation?",
+        "passages": [
+          {
+            "rank": 1,
+            "chunk_id": "pair1_B_0001",
+            "pair_id": "pair1",
+            "paper": "B",
+            "source_file": "Pair1_B.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8567,
+            "text": "Open access\b Original research Deep learning for automatic brain tumour segmentation on MRI: evaluation of recommended reporting criteria via a reproduction and replication study Emilia Gryska ‍ ‍,1,2 Isabella Björkman-­Burtscher,3,4 Asgeir Store Jakola ‍ ‍,5,6 Tora Dunås,5,7 Justin Schneiderman,1,5 Rolf A Heckemann ‍ ‍1,2 To cite: Gryska E, Björkman-­ ABSTRACT Burtscher I, Jakola AS, et al. STRENGTHS AND LIMITATIONS OF THIS STUDY Objectives To determine the reproducibility and Deep learning for automatic replicability of studies that develop and validate ⇒ This is an independent evaluation of the reproduc- brain tumour segmentation segmentation methods for brain tumours on MRI and that"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pair1_B_0007",
+            "pair_id": "pair1",
+            "paper": "B",
+            "source_file": "Pair1_B.pdf",
+            "page_number": 1,
+            "section": "Conclusions  Established reproducibility criteria do not",
+            "section_verified": false,
+            "similarity": 0.8274,
+            "text": "Conclusions Established reproducibility criteria do not into reliable and trusted clinical decision suffciently emphasise description of the preprocessing support tools. pipeline. Discrepancies in preprocessing as a result of insuffcient reporting are likely to infuence segmentation In our previous work,5 we systematically outcomes and hinder clinical utilisation. A detailed explored the literature to identify whether description of the whole processing chain, including prevalent brain lesion segmentation methods © Author(s) (or their preprocessing, is thus necessary to obtain stronger are a suitable basis for developing a tool that employer(s)) 2022. Re-­use evidence of the generalisability of DL-­based brain tumour supports radiological brain"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pair1_B_0002",
+            "pair_id": "pair1",
+            "paper": "B",
+            "source_file": "Pair1_B.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8216,
+            "text": "This is an independent evaluation of the reproduc- brain tumour segmentation segmentation methods for brain tumours on MRI and that ibility of deep learning-­based lesion segmentation on MRI: evaluation of follow established reproducibility criteria; and to evaluate studies that follow established reporting guidelines. recommended reporting whether the reporting guidelines are suffcient. ⇒ The clinical data set acquired at our institution was criteria via a reproduction and Methods Two eligible validation studies of distinct deep suitable for the replication part of the study. replication study. BMJ Open learning (DL) methods were identifed. We implemented ⇒ This study did not aim to"
+          }
+        ]
+      }
+    },
+    "pair2": {
+      "A": {
+        "query": "What self-supervised pre-training methods, datasets, architectures, and experimental results are reported for Swin Transformers in 3D medical image analysis?",
+        "passages": [
+          {
+            "rank": 1,
+            "chunk_id": "pair2_A_0001",
+            "pair_id": "pair2",
+            "paper": "A",
+            "source_file": "Pair2_A.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8721,
+            "text": "Self-Supervised Pre-Training of Swin Transformers for 3D Medical Image Analysis Yucheng Tang˚ Dong Yang Wenqi Li Holger R. Roth Bennett Landman Vanderbilt University NVIDIA NVIDIA NVIDIA Vanderbilt University Daguang Xu Vishwesh Nath: Ali Hatamizadeh:; NVIDIA NVIDIA NVIDIA"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pair2_A_0068",
+            "pair_id": "pair2",
+            "paper": "A",
+            "source_file": "Pair2_A.pdf",
+            "page_number": 8,
+            "section": "7. Conclusions",
+            "section_verified": false,
+            "similarity": 0.8628,
+            "text": "5.5.4 Efﬁcacy of Self-Supervised Objectives transformer-based 3D medical image pre-training, we lever- We perform empirical study on pre-training with different age the power of Swin Transformer encoder for ﬁne-tuning combinations of self-supervised objectives. As shown in Ta- segmentation tasks. Swin UNETR with self-supervised ble 4, on BTCV test set, using pre-trained weights by inpaint- pre-training achieves the state-of-the-art performance on ing achieves the highest improvement at single task modeling. the BTCV multi-organ segmentation challenge and MSD On pairing tasks, inpainting and contrastive learning show challenge. Particularly, we presented the large-scale CT Dice of 84.45% and Hausdorff Distance (HD) of 24.37."
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pair2_A_0012",
+            "pair_id": "pair2",
+            "paper": "A",
+            "source_file": "Pair2_A.pdf",
+            "page_number": 2,
+            "section": "1. Introduction",
+            "section_verified": false,
+            "similarity": 0.8555,
+            "text": "dubbed tasks. This results in a powerful pre-trained model with Swin UNEt TRansformers (Swin UNETR) with a Swin robust feature representation that could be utilized for Transformer encoder that directly utilizes 3D input patches. various medical image analysis downstream tasks. Subsequently, the transformer encoder is pre-trained with tailored, self-supervised tasks by leveraging various proxy • We validate the effectiveness of proposed framework tasks such as image inpainting, 3D rotation prediction, and by ﬁne-tuning the pre-trained Swin UNETR on two contrastive learning (See Fig. 1 for an overview). Speciﬁcally, public benchmarks of MSD and BTCV and achieve the human body presents"
+          }
+        ]
+      },
+      "B": {
+        "query": "How are convolutional neural networks and transformer models evaluated in rigorous 3D medical image segmentation experiments? What datasets, baselines, and results are reported?",
+        "passages": [
+          {
+            "rank": 1,
+            "chunk_id": "pair2_B_0021",
+            "pair_id": "pair2",
+            "paper": "B",
+            "source_file": "Pair2_B.pdf",
+            "page_number": 4,
+            "section": "1    Introduction",
+            "section_verified": false,
+            "similarity": 0.854,
+            "text": "of implicit overﬁtting and a lack of generalizability. Thus, ideally, diﬀerentiating between a pool of development datasets and an independent pool of test datasets for cross-validation against baselines would oﬀer a more reliable assessment of method performance. 3 Systematic 3D Medical Segmentation Benchmark Taking these pitfalls and recommendations into account, we revisit recently pro- posed methods on basis of a systematic and comprehensive benchmark. 3.1 Compared Methods We categorize methods into CNN-based, Transformer-based, and Mamba-based. CNN-based: We include nnU-Net’s original conﬁguration using a vanilla U-Net"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pair2_B_0059",
+            "pair_id": "pair2",
+            "paper": "B",
+            "source_file": "Pair2_B.pdf",
+            "page_number": 11,
+            "section": "References",
+            "section_verified": false,
+            "similarity": 0.8257,
+            "text": "and Y. Xia. Cotr: Eﬃciently bridging cnn and trans- former for 3d medical image segmentation. 2021. 38. Z. Xing, T. Ye, Y. Yang, G. Liu, and L. Zhu. Segmamba: Long-range se- quential modeling mamba for 3d medical image segmentation. arXiv preprint arXiv:2401.13560, 2024. 39. G. Xu, X. Zhang, X. He, and X. Wu. Levit-unet: Make faster encoders with transformer for medical image segmentation. In PRCV, 2023. 40. Y. Zhang, H. Liu, and Q. Hu. Transfuse: Fusing transformers and cnns for medical image segmentation. In MICCAI, 2021. 41. H.-Y. Zhou, J. Guo, Y. Zhang, L. Yu, and et al. nnformer: Interleaved"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pair2_B_0056",
+            "pair_id": "pair2",
+            "paper": "B",
+            "source_file": "Pair2_B.pdf",
+            "page_number": 10,
+            "section": "References",
+            "section_verified": false,
+            "similarity": 0.8021,
+            "text": "28. A. Myronenko. 3d mri brain tumor segmentation using autoencoder regularization. In BrainLes 2018, Held in Conjunction with MICCAI, 2019. 29. O. Ronneberger, P. Fischer, and T. Brox. U-net: Convolutional networks for biomedical image segmentation. In MICCAI, 2015. 30. S. Roy, G. Koehler, M. Baumgartner, C. Ulrich, J. Petersen, F. Isensee, and K. Maier-Hein. Transformer utilization in medical image segmentation networks. arXiv preprint arXiv:2304.04225, 2023. 31. S. Roy, G. Koehler, C. Ulrich, M. Baumgartner, and et al. Mednext: transformer- driven scaling of convnets for medical image segmentation. In MICCAI, 2023. 32. Y. Tang, D. Yang, W. Li, H. R. Roth,"
+          }
+        ]
+      }
+    },
+    "pair3": {
+      "A": {
+        "query": "What PET radiomics methods, patient cohorts, features, external validation procedures, and results are reported for predicting pathologic complete response after neoadjuvant chemotherapy in breast cancer?",
+        "passages": [
+          {
+            "rank": 1,
+            "chunk_id": "pair3_A_0005",
+            "pair_id": "pair3",
+            "paper": "A",
+            "source_file": "Pair3_A.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.9012,
+            "text": "radiomic-score model Radiomic Model for Predicting alone in all cohorts. The newly developed radiomic-score model might enable a more accurate and Pathologic Complete Response after personalized assessment of the tumor response to neoadjuvant chemotherapy in breast cancer. Neoadjuvant Chemotherapy in Breast Cancer. Cancers 2023, 15, 3842. Abstract: The aim of our retrospective study is to develop and externally validate an 18F-FDG https://doi.org/10.3390/ PET-derived radiomics model for predicting pathologic complete response (pCR) after neoadjuvant cancers15153842 chemotherapy (NAC) in breast cancer patients. A total of 87 breast cancer patients underwent curative Academic Editors: Charles Theillet surgery after NAC at Soonchunhyang University Seoul"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pair3_A_0003",
+            "pair_id": "pair3",
+            "paper": "A",
+            "source_file": "Pair3_A.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.9011,
+            "text": "(S.B.P.); jmipark@schmc.ac.kr (J.M.P.); Tel.: +82-2-709-9022 (S.B.P.); +82-32-621-6381 (J.M.P.); Fax: +82-2-709-9066 (S.B.P.); +82-32-621-5749 (J.M.P.) † These authors contributed equally to this work. Simple Summary: The pathologic complete response (pCR) after neoadjuvant chemotherapy (NAC) is a surrogate endpoint for predicting long-term clinical beneﬁt in breast cancer. Recently, the use of radiomic features extracted from 18F-FDG PET/CT has emerged as a promising tool for predicting treatment outcomes in various cancers. We developed and externally validated a predictive model Citation: Lim, C.H.; Choi, J.Y.; Choi, using 18F-FDG PET-based radiomics with the least absolute shrinkage and selection operator (LASSO) J.H.; Lee, J.-H.; Lee, J.; Lim,"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pair3_A_0078",
+            "pair_id": "pair3",
+            "paper": "A",
+            "source_file": "Pair3_A.pdf",
+            "page_number": 12,
+            "section": "References",
+            "section_verified": false,
+            "similarity": 0.8994,
+            "text": "Wang, L.; Song, S.; Huang, G. 18 F-FDG PET/CT radiomic predictors of pathologic complete response (pCR) to neoadjuvant chemotherapy in breast cancer patients. Eur. J. Nucl. Med. Mol. Imaging 2020, 47, 1116–1126. [CrossRef] 16. Antunovic, L.; De Sanctis, R.; Cozzi, L.; Kirienko, M.; Sagona, A.; Torrisi, R.; Tinterri, C.; Santoro, A.; Chiti, A.; Zelic, R.; et al. PET/CT radiomics in breast cancer: Promising tool for prediction of pathological response to neoadjuvant chemotherapy. Eur. J. Nucl. Med. Mol. Imaging 2019, 46, 1468–1477. [CrossRef] 17. Lee, H.; Lee, D.E.; Park, S.; Kim, T.S.; Jung, S.Y.; Lee, S.; Kang, H.S.; Lee, E.S.; Sim,"
+          }
+        ]
+      },
+      "B": {
+        "query": "What PET radiomics features, patient cohorts, prediction methods, performance results, and limitations are reported for breast cancer treatment response?",
+        "passages": [
+          {
+            "rank": 1,
+            "chunk_id": "pair3_B_0003",
+            "pair_id": "pair3",
+            "paper": "B",
+            "source_file": "Pair3_B.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8267,
+            "text": "paper. Abstract: Background: Recently, radiomics has emerged as a possible image-derived biomarker, predominantly stemming from retrospective analyses. We aimed to prospectively assess the predictive role of [18F]FDG-PET radiomics in breast cancer (BC). Methods: Patients affected by stage I–III BC eligible for neoadjuvant chemotherapy (NAC) staged with [18F]FDG-PET/CT were prospectively enrolled. The pathological response to NAC was assessed on surgical specimens. From each primary Citation: Gelardi, F.; Cavinato, L.; De Sanctis, R.; Ninatti, G.; Tiberio, P.; breast lesion, we extracted radiomic PET features and their predictive role with respect to pCR was Rodari, M.; Zambelli, A.; Santoro, A.; assessed. Uni- and"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pair3_B_0001",
+            "pair_id": "pair3",
+            "paper": "B",
+            "source_file": "Pair3_B.pdf",
+            "page_number": 1,
+            "section": "Unidentified",
+            "section_verified": false,
+            "similarity": 0.8214,
+            "text": "diagnostics Article The Predictive Role of Radiomics in Breast Cancer Patients Imaged by [18F]FDG PET: Preliminary Results from a Prospective Cohort Fabrizia Gelardi 1,2,3,† , Lara Cavinato 4,† , Rita De Sanctis 1,5 , Gaia Ninatti 3,6 , Paola Tiberio 1,5 , Marcello Rodari 5, Alberto Zambelli 1,5 , Armando Santoro 1,5 , Bethania Fernandes 5 , Arturo Chiti 2,3, Lidija Antunovic 3,* and Martina Sollini 2,3 1 Department of Biomedical Sciences, Humanitas University, 20072 Pieve Emanuele, Italy; gelardi.fabrizia@hsr.it (F.G.); rita.de_sanctis@hunimed.eu (R.D.S.); paola.tiberio@cancercenter.humanitas.it (P.T.); alberto.zambelli@hunimed.eu (A.Z.); armando.santoro@cancercenter.humanitas.it (A.S.) 2 Faculty of Medicine and Surgery, Vita-Salute San Raffaele University, 20132 Milan,"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pair3_B_0055",
+            "pair_id": "pair3",
+            "paper": "B",
+            "source_file": "Pair3_B.pdf",
+            "page_number": 10,
+            "section": "5. Conclusions",
+            "section_verified": false,
+            "similarity": 0.8208,
+            "text": "5. Conclusions Radiomic features extracted from baseline [18F]FDG PET/CT failed to predict the NAC treatment response in this preliminary analysis of a prospective cohort of BC patients. However, radiomic features extracted from the primary tumour accurately predicted the clinical stage of the disease. This approach could improve BC management, optimizing treatment strategies, positively impacting patient outcomes, and reducing healthcare costs. Supplementary Materials: The following supporting information can be downloaded at https: //www.mdpi.com/article/10.3390/diagnostics14202312/s1. Table S1: Report on image processing and image biomarker extraction; Table S2: Number of missing values per feature; Table S3: Descriptive statistics of the numerical variables stratified into"
+          }
+        ]
+      }
+    }
+  }
+}

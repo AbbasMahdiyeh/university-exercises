@@ -1,0 +1,17 @@
+# Local vector database (rebuild with index.py)
+/outputs/chroma_db/
+
+# API credentials
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Interrupted/experimental API runs
+/outputs/rag_k*_medium_partial.json
+
+# Local temporary files
+*.tmp
